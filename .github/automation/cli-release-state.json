@@ -1,9 +1,9 @@
 {
   "repo": "github/copilot-cli",
-  "lastTag": "v1.0.121",
-  "lastName": "1.0.121",
-  "lastUrl": "https://github.com/github/copilot-cli/releases/tag/v1.0.121",
-  "lastPublishedAt": "2026-12-04T17:16:46Z",
+  "lastTag": "v1.0.122",
+  "lastName": "1.0.122",
+  "lastUrl": "https://github.com/github/copilot-cli/releases/tag/v1.0.122",
+  "lastPublishedAt": "2026-12-07T14:55:03Z",
   "lastModels": [
     "gpt-4.1",
     "gpt-5.4",
